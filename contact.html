@@ -1,0 +1,172 @@
+<section class="contact-section py-5" id="contact">
+  <div class="container">
+
+    <!-- Section Header -->
+    <div class="text-center mb-5">
+      <span class="sub-title text-danger text-uppercase fw-bold mb-2 d-inline-block">Get In Touch</span>
+      <h2 class="section-title mb-3">Contact Us & Book Appointment</h2>
+      <div class="title-underline mx-auto"></div>
+      <p class="section-subtitle text-muted mx-auto mt-3" style="max-width: 650px;">
+        Schedule a diagnostic scan, consult DR.Anand, or query our clinical desk regarding surgeries and checkups.
+      </p>
+    </div>
+
+    <div class="row g-5">
+
+      <!-- Left Column: Contact info & Map -->
+      <div class="col-lg-5">
+        <div class="contact-info-panel h-100 d-flex flex-column gap-4">
+
+          <!-- Contact Detail Cards -->
+          <div class="contact-detail-card d-flex align-items-center p-3">
+            <div class="info-icon-box bg-danger-soft text-danger me-3">
+              <i class="bi bi-geo-alt-fill"></i>
+            </div>
+            <div class="info-text">
+              <h4 class="info-label mb-1">Our Location</h4>
+              <p class="info-val mb-0 text-muted">Anand Ortho Clinic, Saraidhela main road, Near Big Bazaar mall, Care
+                and Cure Building, Dhanbad Pincode-828127</p>
+            </div>
+          </div>
+
+          <div class="contact-detail-card d-flex align-items-center p-3">
+            <div class="info-icon-box bg-danger-soft text-danger me-3">
+              <i class="bi bi-telephone-fill"></i>
+            </div>
+            <div class="info-text">
+              <h4 class="info-label mb-1">Phone Number</h4>
+              <p class="info-val mb-0 text-muted">+91 7679146218 / +91 7679146218</p>
+            </div>
+          </div>
+
+          <div class="contact-detail-card d-flex align-items-center p-3">
+            <div class="info-icon-box bg-danger-soft text-danger me-3">
+              <i class="bi bi-envelope-fill"></i>
+            </div>
+            <div class="info-text">
+              <h4 class="info-label mb-1">Email Address</h4>
+              <p class="info-val mb-0 text-muted">aanandortho@anandorthopaedichospital.com</p>
+            </div>
+          </div>
+
+          <div class="contact-detail-card d-flex align-items-center p-3">
+            <div class="info-icon-box bg-danger-soft text-danger me-3">
+              <i class="bi bi-clock-fill"></i>
+            </div>
+            <div class="info-text">
+              <h4 class="info-label mb-1">Working Hours</h4>
+              <p class="info-val mb-0 text-muted"> Mon / Wed / Fri · 10AM – 2PM & 7PM – 9PM</p>
+            </div>
+          </div>
+
+          <!-- Embedded Map -->
+          <div class="map-container flex-grow-1">
+            <iframe src="https://www.google.com/maps/embed?pb=..." width="100%" height="250" style="border:0;"
+              allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="map-iframe">
+            </iframe>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Right Column: Appointment Form -->
+      <div class="col-lg-7">
+        <div class="booking-card p-4 p-md-5">
+
+          @if (!isSubmitted()) {
+          <h3 class="card-title mb-4">Request a Consultation</h3>
+
+          <form (ngSubmit)="onSubmit()" #bookingForm="ngForm" class="appointment-form">
+            <div class="row g-4">
+
+              <div class="col-md-6">
+                <label class="form-label fw-bold">Full Name *</label>
+                <input type="text" class="form-control" name="name" [(ngModel)]="formData.name" required
+                  placeholder="Enter your name">
+              </div>
+
+              <div class="col-md-6">
+                <label class="form-label fw-bold">Phone Number *</label>
+                <input type="tel" class="form-control" name="phone" [(ngModel)]="formData.phone" required maxlength="10"
+                  pattern="[0-9]{10}" (input)="formData.phone = formData.phone.replace(/[^0-9]/g, '')"
+                  placeholder="Enter phone number">
+              </div>
+
+              <!---> <div class="col-md-6">
+                  <label class="form-label fw-bold">Phone Number *</label>
+                  <input 
+                    type="tel" 
+                    class="form-control" 
+                    name="phone" 
+                    [(ngModel)]="formData.phone" 
+                    required 
+                    placeholder="Enter phone number">
+                </div>-->
+
+              <div class="col-md-6">
+                <label class="form-label fw-bold">Email Address</label>
+                <input type="email" class="form-control" name="email" [(ngModel)]="formData.email"
+                  placeholder="Enter your email">
+              </div>
+
+              <div class="col-md-6">
+                <label class="form-label fw-bold">Select Service *</label>
+                <select class="form-select" name="service" [(ngModel)]="formData.service" required>
+                  <option value="" disabled selected>Choose a service</option>
+                  @for (service of services; track service) {
+                  <option [value]="service">{{ service }}</option>
+                  }
+                </select>
+              </div>
+
+              <div class="col-md-12">
+                <label class="form-label fw-bold">Preferred Date</label>
+                <input type="date" class="form-control" name="date" [(ngModel)]="formData.date">
+              </div>
+
+              <div class="col-md-12">
+                <label class="form-label fw-bold">Message / Symptoms</label>
+                <textarea class="form-control" name="message" rows="4" [(ngModel)]="formData.message"
+                  placeholder="Describe your symptoms or diagnostic request..."></textarea>
+              </div>
+
+              <div class="col-12 mt-4">
+                <button type="submit"
+                  class="btn btn-danger w-100 py-3 fw-bold submit-btn d-flex align-items-center justify-content-center"
+                  [disabled]="bookingForm.invalid || isSubmitting()">
+
+                  @if (isSubmitting()) {
+                  <span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span>
+                  <span>Requesting Appointment...</span>
+                  } @else {
+                  <span>Confirm Booking Request</span>
+                  }
+                </button>
+              </div>
+
+            </div>
+          </form>
+          } @else {
+          <!-- Success Message Card -->
+          <div class="success-card text-center py-4 animate-scale-in">
+            <div class="success-icon-box text-success mb-4">
+              <i class="bi bi-check-circle-fill"></i>
+            </div>
+            <h3 class="success-title mb-3">Appointment Requested!</h3>
+            <p class="success-desc text-muted mb-4 mx-auto" style="max-width: 450px;">
+              Thank you for scheduling with Aanand Ortho. Our clinic front desk will contact you at your phone number
+              within 2 hours to confirm your time slot.
+            </p>
+            <button class="btn btn-outline-danger px-5 py-2.5 fw-bold" (click)="resetForm()">
+              Book Another Appointment
+            </button>
+          </div>
+          }
+
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>

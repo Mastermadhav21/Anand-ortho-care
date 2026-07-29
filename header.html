@@ -1,0 +1,147 @@
+<!-- Top Bar -->
+<div class="top-bar bg-danger text-white py-2">
+  <div class="container d-flex justify-content-between align-items-center">
+
+    <div class="top-left d-flex align-items-center">
+      <span class="me-4">
+        <i class="bi bi-telephone-fill me-2"></i> +91 7679146218
+      </span>
+
+      <span class="me-4">
+        <i class="bi bi-telephone-fill me-2"></i> +91 7679146218
+      </span>
+
+      <span>
+        <i class="bi bi-envelope-fill me-2"></i> aanandortho@anandorthopaedichospital.com
+      </span>
+    </div>
+
+    <div class="top-right d-flex align-items-center">
+      <span class="me-4">
+        <i class="bi bi-clock-fill me-2"></i>
+        Mon / Wed / Fri · 10AM – 2PM & 7PM – 9PM
+      </span>
+
+      <div class="social-icons">
+
+        <a href="https://www.facebook.com/AnandCureAndCare/" target="_blank" rel="noopener noreferrer"
+          class="text-white me-3">
+          <i class="bi bi-facebook"></i>
+        </a>
+
+        <a href="https://www.instagram.com/dr.c.b.mehta?igshid=1s0lzqwzj2tcl" target="_blank" rel="noopener noreferrer"
+          class="text-white me-3">
+          <i class="bi bi-instagram"></i>
+        </a>
+
+        <a href="https://www.youtube.com/channel/UCHiF0oXFFHbkuDwpbjdBRog" target="_blank" rel="noopener noreferrer"
+          class="text-white">
+          <i class="bi bi-youtube"></i>
+        </a>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Header -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top custom-navbar">
+  <div class="container">
+
+    <!-- Logo -->
+    <a class="navbar-brand" routerLink="/">
+      <img src="assets/images/logo.jpeg" alt="Logo" class="logo">
+    </a>
+
+    <!-- Mobile Toggle -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navigation -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+
+      <ul class="navbar-nav">
+
+        <!-- Home -->
+        <li class="nav-item">
+          <a class="nav-link" [class.active]="activeTab() === 'Home'" routerLink="/" (click)="selectTab('Home')">
+            Home
+          </a>
+        </li>
+
+        <!-- About -->
+        <li class="nav-item">
+          <a class="nav-link" [class.active]="activeTab() === 'About'" routerLink="/about" (click)="selectTab('About')">
+            About
+          </a>
+        </li>
+
+        <!-- Gallery -->
+        <li class="nav-item">
+          <a class="nav-link" [class.active]="activeTab() === 'Gallery'" routerLink="/gallery"
+            (click)="selectTab('Gallery')">
+            Gallery
+          </a>
+        </li>
+
+        <!-- Services -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" [class.active]="isServiceActive()" data-bs-toggle="dropdown">
+
+            Services
+          </a>
+
+          <ul class="dropdown-menu">
+            @for (service of services; track service.name) {
+            <li>
+              <a class="dropdown-item" [routerLink]="service.route" (click)="selectTab(service.name)">
+                {{ service.name }}
+              </a>
+            </li>
+            }
+          </ul>
+        </li>
+
+        <!-- Diseases & Conditions -->
+        <!--<li class="nav-item">
+          <a
+            class="nav-link"
+            [class.active]="activeTab() === 'Diseases & Conditions'"
+            routerLink="/about"
+            (click)="selectTab('Diseases & Conditions')">
+
+            Diseases & Conditions
+          </a>
+        </li>-->
+
+        <!-- For Patients -->
+        <!--<li class="nav-item">
+          <a
+            class="nav-link"
+            [class.active]="activeTab() === 'For Patients'"
+            routerLink="/about"
+            (click)="selectTab('For Patients')">
+
+            For Patients
+          </a>
+        </li>-->
+
+        <!-- Contact -->
+        <li class="nav-item">
+          <a class="nav-link" [class.active]="activeTab() === 'Contact'" routerLink="/contact"
+            (click)="selectTab('Contact')">
+
+            Contact Us
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+  </div>
+</nav>

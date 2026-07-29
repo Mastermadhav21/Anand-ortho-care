@@ -1,0 +1,68 @@
+<section class="about-section py-5" id="about">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      
+      <!-- Left Column: Text & Values -->
+      <div class="col-lg-7">
+        <div class="about-content">
+          <span class="sub-title text-danger text-uppercase fw-bold mb-2 d-inline-block">About Anand Ortho</span>
+          <h2 class="section-title mb-4">Dedicated to Restoring Your Mobility & Quality of Life</h2>
+          <p class="description mb-4">
+            At Anand Ortho, we are committed to providing top-tier, comprehensive orthopedic and diagnostic care. 
+            Led by Dr. Anand, our clinic integrates advanced clinical expertise with cutting-edge medical technologies 
+            to treat joint diseases, sports injuries, fractures, and complex skeletal conditions.
+          </p>
+
+          <!-- Core Values -->
+          <div class="row g-4 mb-4">
+            @for (value of values; track value.title) {
+              <div class="col-md-4">
+                <div class="value-card p-3 h-100">
+                  <div class="value-icon mb-3">
+                    <i [className]="value.icon"></i>
+                  </div>
+                  <h4 class="value-title mb-2">{{ value.title }}</h4>
+                  <p class="value-desc mb-0">{{ value.desc }}</p>
+                </div>
+              </div>
+            }
+          </div>
+
+          <!-- Statistics Grid -->
+          <div class="row g-3 stats-grid">
+            @for (stat of stats; track stat.label) {
+              <div class="col-6 col-sm-3">
+                <div class="stat-card text-center p-3">
+                  <h3 class="stat-value text-danger mb-1">{{ stat.value }}</h3>
+                  <span class="stat-label text-muted">{{ stat.label }}</span>
+                </div>
+              </div>
+            }
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Doctor Card -->
+      <div class="col-lg-5">
+        <div class="doctor-card-wrapper">
+          <div class="doctor-card text-center p-4">
+            <div class="doctor-img-wrapper mb-4">
+              <img src="assets/images/dr.jpg" alt="Dr. Aanand" class="img-fluid doctor-img">
+              <div class="doctor-experience-badge">15+ Yrs Exp</div>
+            </div>
+            <h3 class="doctor-name mb-1">Dr.Vikas Anand</h3>
+            <span class="doctor-role text-danger fw-bold d-block mb-3">Consultant Orthopaedic Surgeon
+Anand Hospital , Dhanbad</span>
+            <p class="doctor-bio mb-4 text-muted">
+              "My mission is to help patients regain pain-free movement. Through precise diagnostics and tailored treatments, we guide you every step of the way back to health."
+            </p>
+            <div class="doctor-actions">
+              <a href="#contact" class="btn btn-danger w-100 py-2.5 fw-bold">Consult Dr. Aanand</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>

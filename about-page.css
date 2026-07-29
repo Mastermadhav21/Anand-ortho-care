@@ -1,0 +1,341 @@
+.about-hero-header {
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.page-title {
+  font-family: var(--font-heading, 'Outfit', sans-serif);
+  font-size: 2.75rem;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+  color: #94a3b8;
+}
+
+.breadcrumb-item.active {
+  color: #64748b;
+  font-weight: 500;
+}
+
+/* Story Section */
+.story-section {
+  background-color: #ffffff;
+}
+
+.section-title {
+  font-family: var(--font-heading, 'Outfit', sans-serif);
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.25;
+}
+
+.story-desc {
+  font-size: 1.02rem;
+  line-height: 1.75;
+}
+
+.infrastructure-img-box {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.04);
+}
+
+.infrastructure-img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.infrastructure-img-box:hover .infrastructure-img {
+  transform: scale(1.03);
+}
+
+/* Technology Cards */
+.tech-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.tech-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(220, 53, 69, 0.2);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.04) !important;
+}
+
+.tech-icon-box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  background-color: rgba(220, 53, 69, 0.08);
+  color: #dc3545;
+  border-radius: 10px;
+  font-size: 1.6rem;
+  transition: all 0.3s ease;
+}
+
+.tech-card:hover .tech-icon-box {
+  background-color: #dc3545;
+  color: #ffffff;
+}
+
+.tech-title {
+  font-family: var(--font-heading, 'Outfit', sans-serif);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.tech-desc {
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* Medical Specialists team */
+.team-section {
+  background-color: #ffffff;
+}
+
+.team-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.05) !important;
+  border-color: rgba(220, 53, 69, 0.15);
+}
+
+.team-img-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 250px;
+  margin: 0 auto;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+}
+
+.team-img {
+  width: 100%;
+  height: 290px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.team-card:hover .team-img {
+  transform: scale(1.03);
+}
+
+.team-badge {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  background-color: #dc3545;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(220, 53, 69, 0.3);
+}
+
+.team-name {
+  font-family: var(--font-heading, 'Outfit', sans-serif);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.team-role {
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+}
+
+.team-bio {
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+
+
+
+/* Testimonial Cards */
+.testimonial-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  transition: all 0.3s ease;
+}
+
+.testimonial-card:hover {
+  border-color: rgba(220, 53, 69, 0.12);
+}
+
+.review-text {
+  font-style: italic;
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.reviewer-initials {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: rgba(220, 53, 69, 0.08);
+  font-size: 1.15rem;
+}
+
+.reviewer-name {
+  font-family: var(--font-heading, 'Outfit', sans-serif);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.reviewer-condition {
+  font-size: 0.78rem;
+}
+
+/* Responsive Rules */
+@media (max-width: 991px) {
+  .page-title {
+    font-size: 2.25rem;
+  }
+  
+  .section-title {
+    font-size: 1.95rem;
+  }
+  
+  .infrastructure-img {
+    height: 300px;
+  }
+}
+
+@media (max-width: 575px) {
+  .page-title {
+    font-size: 1.85rem;
+  }
+  
+  .section-title {
+    font-size: 1.65rem;
+  }
+}
+
+.expertise-section{
+    background:#f8f4ef;
+}
+
+.sub-title{
+    color:#be321f;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:3px;
+    text-transform:uppercase;
+}
+
+.main-title{
+    font-size:48px;
+    font-weight:700;
+    margin:15px 0;
+    color:#1b1b1b;
+}
+
+.title-line{
+    width:70px;
+    height:4px;
+    background:#b88a60;
+    margin:20px auto 0;
+    border-radius:10px;
+}
+
+.procedure-card{
+    height:115px;
+    background:#ffffff;
+    border:1px solid #ead9c8;
+    border-radius:18px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:28px 30px;
+    text-decoration:none;
+    color:#111;
+    transition:.35s;
+    box-shadow:0 8px 20px rgba(0,0,0,.05);
+}
+
+.procedure-card span{
+    font-size:20px;
+    font-weight:600;
+    width:80%;
+    line-height:1.4;
+}
+
+.procedure-card i{
+    font-size:26px;
+    color:#be321f;
+    transition:.35s;
+}
+
+.procedure-card:hover{
+    background:#be321f;
+    color:#fff;
+    transform:translateY(-6px);
+}
+
+.procedure-card:hover i{
+    color:#fff;
+    transform:translateX(8px);
+}
+
+.procedure-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+    padding:18px 42px;
+    border:2px solid #be321f;
+    border-radius:50px;
+    text-decoration:none;
+    color:#1b1b1b;
+    font-size:22px;
+    font-weight:600;
+    transition:.35s;
+}
+
+.procedure-btn:hover{
+    background:#be321f;
+    color:#fff;
+}
+
+@media(max-width:992px){
+
+    .main-title{
+        font-size:34px;
+    }
+
+    .procedure-card{
+        height:95px;
+        padding:20px;
+    }
+
+    .procedure-card span{
+        font-size:18px;
+    }
+
+    .procedure-btn{
+        font-size:18px;
+        padding:15px 30px;
+    }
+
+}

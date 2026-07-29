@@ -1,0 +1,171 @@
+<!-- ================= Breadcrumb ================= -->
+
+<section class="breadcrumb-section">
+    <div class="container">
+
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+
+                <li class="breadcrumb-item">
+                    <a routerLink="/">Home</a>
+                </li>
+
+                <li class="breadcrumb-item">
+                    <a routerLink="/services">Services</a>
+                </li>
+
+                <li class="breadcrumb-item active">
+                    Orthopedics
+                </li>
+
+            </ol>
+        </nav>
+
+    </div>
+</section>
+
+<!-- ================= Heading ================= -->
+
+<section class="py-5 bg-white">
+    <div class="container text-center">
+
+        <h1 class="display-5 fw-bold">
+            Orthopedics
+        </h1>
+
+        <p class="lead text-muted mt-3">
+            Our Orthopedic Department offers comprehensive diagnosis, treatment, and rehabilitation for bone, joint, muscle, ligament, and spine conditions using advanced technology and patient-centered care.
+        </p>
+
+    </div>
+</section>
+
+<!-- ================= Services Cards ================= -->
+
+<section class="cards-section">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-lg-3 col-md-6" *ngFor="let item of procedures">
+
+                <div class="procedure-card">
+
+                    <h5>
+                        {{ item.title }}
+                    </h5>
+
+                    <p>
+                        {{ item.description }}
+                    </p>
+
+                    <a [routerLink]="item.route">
+
+                        Learn More
+
+                        <i class="bi bi-arrow-right ms-2"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= Consultation ================= -->
+
+<section class="consultation">
+
+    <div class="container">
+
+        <div class="consult-box">
+
+            <h2>
+                Suffering from Bone, Joint, or Muscle Pain?
+            </h2>
+
+            <p>
+                Book a consultation with our experienced orthopedic specialists for accurate diagnosis, advanced treatment options, and personalized rehabilitation plans to restore your mobility and improve your quality of life.
+            </p>
+
+            <div class="mt-4">
+
+                <button class="btn btn-light me-3">
+
+                    <i class="bi bi-calendar-check me-2"></i>
+
+                    Book Appointment
+
+                </button>
+
+                <button class="btn btn-outline-light">
+
+                    <i class="bi bi-envelope me-2"></i>
+
+                    Contact Our Specialists
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= Bottom Banner ================= -->
+
+<section class="bottom-banner">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-7">
+
+                <h2>
+                    Restoring Movement, Relieving Pain
+                </h2>
+
+                <p>
+                    From fracture management and sports injury treatment to joint replacement and minimally invasive orthopedic procedures, our expert team is dedicated to helping you regain strength, mobility, and an active lifestyle.
+                </p>
+
+            </div>
+
+            <div class="col-lg-5 text-lg-end mt-4 mt-lg-0">
+
+                <div class="banner-buttons">
+
+                    <button class="btn btn-outline-light">
+
+                        <i class="bi bi-telephone me-2"></i>
+
+                        +91 7679146218
+
+                    </button>
+
+                    <button class="btn btn-outline-light ms-2">
+
+                        <i class="bi bi-envelope me-2"></i>
+
+                        Contact Us
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>

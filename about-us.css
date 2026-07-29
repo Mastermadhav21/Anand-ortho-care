@@ -1,0 +1,187 @@
+.about-section {
+  background-color: #ffffff;
+  color: #1f2937;
+  font-family: var(--font-body, 'Plus Jakarta Sans', sans-serif);
+}
+
+.sub-title {
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+}
+
+.section-title {
+  font-family: var(--font-heading, 'Outfit', sans-serif);
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.25;
+}
+
+.description {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: #4b5563;
+}
+
+/* Value Cards */
+.value-card {
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.value-card:hover {
+  transform: translateY(-5px);
+  background-color: #ffffff;
+  border-color: #dc3545;
+  box-shadow: 0 10px 25px rgba(220, 53, 69, 0.1);
+}
+
+.value-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  background-color: rgba(220, 53, 69, 0.08);
+  border-radius: 8px;
+  color: #dc3545;
+  font-size: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.value-card:hover .value-icon {
+  background-color: #dc3545;
+  color: #ffffff;
+}
+
+.value-title {
+  font-family: var(--font-heading, 'Outfit', sans-serif);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.value-desc {
+  font-size: 0.85rem;
+  color: #6b7280;
+  line-height: 1.5;
+}
+
+/* Stats Cards */
+.stat-card {
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  border-color: rgba(220, 53, 69, 0.3);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+}
+
+.stat-value {
+  font-family: var(--font-heading, 'Outfit', sans-serif);
+  font-size: 1.75rem;
+  font-weight: 800;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/* Doctor Profile Card */
+.doctor-card-wrapper {
+  position: relative;
+  z-index: 1;
+}
+
+.doctor-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.doctor-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.doctor-img-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 280px;
+  margin: 0 auto;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.doctor-img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.5s ease;
+}
+
+.doctor-card:hover .doctor-img {
+  transform: scale(1.04);
+}
+
+.doctor-experience-badge {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  background-color: #dc3545;
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(220, 53, 69, 0.35);
+}
+
+.doctor-name {
+  font-family: var(--font-heading, 'Outfit', sans-serif);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.doctor-role {
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+}
+
+.doctor-bio {
+  font-style: italic;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 991px) {
+  .section-title {
+    font-size: 2.15rem;
+  }
+  
+  .doctor-img-wrapper {
+    max-width: 250px;
+  }
+}
+
+@media (max-width: 575px) {
+  .section-title {
+    font-size: 1.85rem;
+  }
+  
+  .description {
+    font-size: 0.95rem;
+  }
+}

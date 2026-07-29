@@ -1,0 +1,262 @@
+#orthoCarousel {
+  position: relative;
+  width: 100%;
+  height: 580px;
+  background-color: #090d16;
+  overflow: hidden;
+}
+
+.carousel-inner,
+.carousel-item {
+  height: 100%;
+}
+
+.slide-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.slide-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 6s ease;
+}
+
+/* Ken Burns Zoom Effect */
+.carousel-item.active .slide-img {
+  transform: scale(1.08);
+}
+
+.slide-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    rgba(9, 13, 22, 0.85) 0%,
+    rgba(9, 13, 22, 0.6) 50%,
+    rgba(9, 13, 22, 0.25) 100%
+  );
+  z-index: 1;
+}
+
+/* Caption Alignment overrides */
+.carousel-caption {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  padding: 0;
+  z-index: 2;
+  text-shadow: none;
+}
+
+.caption-content {
+  padding: 0 1rem;
+}
+
+/* Typography & Badges */
+.slide-badge {
+  background-color: #dc3545;
+  color: #fff;
+  font-family: var(--font-heading, 'Outfit', sans-serif);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  padding: 0.45rem 1rem;
+  border-radius: 4px;
+  box-shadow: 0 4px 10px rgba(220, 53, 69, 0.3);
+  margin-bottom: 1.5rem;
+  display: inline-block;
+  opacity: 0;
+}
+
+.slide-title {
+  font-family: var(--font-heading, 'Outfit', sans-serif);
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  margin-bottom: 1rem;
+  opacity: 0;
+}
+
+.slide-subtitle {
+  font-family: var(--font-body, 'Plus Jakarta Sans', sans-serif);
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: #e2e8f0;
+  margin-bottom: 2rem;
+  opacity: 0;
+}
+
+.slide-actions {
+  opacity: 0;
+}
+
+.slide-btn-primary {
+  font-weight: 700;
+  box-shadow: 0 4px 15px rgba(220, 53, 69, 0.4);
+}
+
+.slide-btn-primary:hover {
+  background-color: #bb2d3b;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(220, 53, 69, 0.5);
+}
+
+.slide-btn-secondary {
+  border-width: 2px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.slide-btn-secondary:hover {
+  background-color: #ffffff;
+  color: #090d16 !important;
+  transform: translateY(-2px);
+}
+
+/* Indicators */
+.carousel-indicators [data-bs-target] {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.4);
+  border: none;
+  margin: 0 6px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.carousel-indicators .active {
+  width: 28px;
+  border-radius: 6px;
+  background-color: #dc3545;
+  box-shadow: 0 0 10px rgba(220, 53, 69, 0.5);
+}
+
+/* Custom Navigation Controls */
+.carousel-control-prev,
+.carousel-control-next {
+  width: 60px;
+  height: 60px;
+  background-color: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+  margin: 0 20px;
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+#orthoCarousel:hover .carousel-control-prev,
+#orthoCarousel:hover .carousel-control-next {
+  opacity: 0.8;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+  background-color: #dc3545;
+  border-color: #dc3545;
+  opacity: 1 !important;
+  box-shadow: 0 4px 15px rgba(220, 53, 69, 0.4);
+}
+
+/* Slide Entrance Animations */
+.carousel-item.active .animate-fade-in-down {
+  animation: slideDown 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.carousel-item.active .animate-fade-in-up {
+  animation: slideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.carousel-item.active .animate-fade-in-up-delay {
+  animation: slideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.25s forwards;
+}
+
+.carousel-item.active .animate-fade-in-up-delay-2 {
+  animation: slideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.5s forwards;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Responsive CSS */
+@media (max-width: 991px) {
+  #orthoCarousel {
+    height: 480px;
+  }
+  
+  .slide-title {
+    font-size: 2.25rem;
+  }
+  
+  .slide-subtitle {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+  }
+}
+
+@media (max-width: 575px) {
+  #orthoCarousel {
+    height: 400px;
+  }
+  
+  .slide-title {
+    font-size: 1.75rem;
+  }
+  
+  .slide-badge {
+    font-size: 0.75rem;
+    margin-bottom: 1rem;
+  }
+  
+  .slide-subtitle {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  
+  .slide-actions .btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+  }
+  
+  .carousel-control-prev,
+  .carousel-control-next {
+    display: none;
+  }
+}

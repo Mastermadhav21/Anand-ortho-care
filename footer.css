@@ -1,0 +1,135 @@
+.ortho-footer {
+  background-color: #111726;
+  color: #f8fafc;
+  font-family: var(--font-body, 'Plus Jakarta Sans', sans-serif);
+}
+
+.footer-logo {
+  height: 55px;
+  object-fit: contain;
+  transition: all 0.3s ease;
+}
+
+.brand-summary {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: #94a3b8 !important;
+}
+
+/* Social Icons */
+.footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.03);
+  color: #94a3b8;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  font-size: 1.05rem;
+  text-decoration: none;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.social-link:hover {
+  background-color: #dc3545;
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 12px rgba(220, 53, 69, 0.4);
+  border-color: #dc3545;
+}
+
+/* Titles */
+.footer-title {
+  font-family: var(--font-heading, 'Outfit', sans-serif);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #ffffff;
+  position: relative;
+  padding-bottom: 0.65rem;
+}
+
+.footer-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 35px;
+  height: 2.5px;
+  background-color: #dc3545;
+  border-radius: 2px;
+}
+
+/* Links */
+.footer-link {
+  display: inline-block;
+  color: #94a3b8;
+  text-decoration: none;
+  font-size: 0.85rem;
+  transition: all 0.25s ease;
+}
+
+.footer-link i {
+  font-size: 0.65rem;
+  vertical-align: middle;
+  transition: transform 0.2s ease;
+}
+
+.footer-link:hover {
+  color: #ffffff;
+  transform: translateX(4px);
+}
+
+.footer-link:hover i {
+  color: #dc3545;
+}
+
+/* Contact List */
+.footer-contact-list li {
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.footer-contact-list i {
+  font-size: 1.1rem;
+}
+
+/* Copyright Bar */
+.copyright-bar {
+  background-color: #090d16;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.copyright-text {
+  font-size: 0.8rem;
+}
+
+.policy-link {
+  color: #94a3b8;
+  text-decoration: none;
+  font-size: 0.8rem;
+  transition: color 0.2s ease;
+}
+
+.policy-link:hover {
+  color: #ffffff;
+}
+
+.text-muted {
+  color: rgb(124 137 157) !important;
+}
+
+/* Responsive Overrides */
+@media (max-width: 767px) {
+  .copyright-bar .container {
+    text-align: center;
+    gap: 0.5rem;
+  }
+}

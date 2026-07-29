@@ -1,0 +1,51 @@
+<div id="orthoCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="6000">
+  <!-- Indicators -->
+  <div class="carousel-indicators">
+    @for (slide of slides; track $index) {
+      <button 
+        type="button" 
+        data-bs-target="#orthoCarousel" 
+        [attr.data-bs-slide-to]="$index" 
+        [class.active]="$first"
+        [attr.aria-current]="$first ? 'true' : null"
+        [attr.aria-label]="'Slide ' + ($index + 1)">
+      </button>
+    }
+  </div>
+
+  <!-- Slides -->
+  <div class="carousel-inner">
+    @for (slide of slides; track slide.title) {
+      <div class="carousel-item" [class.active]="$first">
+        <div class="slide-image-wrapper">
+          <img [src]="slide.image" class="d-block w-100 slide-img" [alt]="slide.title">
+          <div class="slide-overlay"></div>
+        </div>
+        
+        <div class="carousel-caption">
+          <div class="container text-start">
+            <div class="caption-content col-lg-8">
+              <span class="slide-badge animate-fade-in-down">{{ slide.badge }}</span>
+              <h1 class="slide-title animate-fade-in-up">{{ slide.title }}</h1>
+              <p class="slide-subtitle animate-fade-in-up-delay">{{ slide.subtitle }}</p>
+              <div class="slide-actions animate-fade-in-up-delay-2">
+                <a [href]="slide.actionLink" class="btn btn-danger btn-lg me-3 px-4 py-2.5 slide-btn-primary">{{ slide.actionText }}</a>
+                <a href="#contact" class="btn btn-outline-light btn-lg px-4 py-2.5 slide-btn-secondary">Book Appointment</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+
+  <!-- Controls -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#orthoCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#orthoCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>

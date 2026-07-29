@@ -1,0 +1,604 @@
+/* ===================================================
+   GOOGLE FONT
+=================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===================================================
+   BREADCRUMB
+=================================================== */
+
+.breadcrumb-section{
+
+    background:linear-gradient(135deg,#f8fbff,#eef6ff);
+
+    padding:22px 0;
+
+    border-bottom:1px solid #e5e7eb;
+
+}
+
+.breadcrumb{
+
+    margin:0;
+
+    background:none;
+
+}
+
+.breadcrumb-item a{
+
+    text-decoration:none;
+
+    color:#0d6efd;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.breadcrumb-item a:hover{
+
+    color:#dc3545;
+
+}
+
+.breadcrumb-item.active{
+
+    color:#64748b;
+
+    font-weight:600;
+
+}
+
+
+/* ===================================================
+   HERO
+=================================================== */
+
+.py-5{
+
+    background:
+    radial-gradient(circle at top right,#dbeafe 0%,transparent 35%),
+    radial-gradient(circle at bottom left,#e0f2fe 0%,transparent 40%),
+    linear-gradient(135deg,#ffffff,#f8fbff);
+
+    padding:90px 0 !important;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.py-5::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:500px;
+
+    height:500px;
+
+    background:rgba(37,99,235,.05);
+
+    border-radius:50%;
+
+    right:-180px;
+
+    top:-180px;
+
+}
+
+.display-5{
+
+    font-size:3.2rem;
+
+    font-weight:800;
+
+    color:#0f172a;
+
+    margin-bottom:25px;
+
+}
+
+.display-5::after{
+
+    content:"";
+
+    display:block;
+
+    width:90px;
+
+    height:5px;
+
+    margin:20px auto;
+
+    border-radius:20px;
+
+    background:linear-gradient(90deg,#2563eb,#06b6d4);
+
+}
+
+.lead{
+
+    max-width:900px;
+
+    margin:auto;
+
+    color:#64748b;
+
+    line-height:1.9;
+
+    font-size:1.1rem;
+
+}
+
+
+/* ===================================================
+   CARDS SECTION
+=================================================== */
+
+.cards-section{
+
+    background:#f8fafc;
+
+    padding:90px 0;
+
+}
+
+
+/* ===================================================
+   CARD
+=================================================== */
+
+.procedure-card{
+
+    background:#fff;
+
+    border-radius:22px;
+
+    padding:35px;
+
+    height:100%;
+
+    position:relative;
+
+    overflow:hidden;
+
+    transition:.45s;
+
+    border:1px solid #edf2f7;
+
+    box-shadow:
+
+    0 15px 40px rgba(15,23,42,.06);
+
+}
+
+.procedure-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:110px;
+
+    height:110px;
+
+    background:#eff6ff;
+
+    border-radius:50%;
+
+    right:-40px;
+
+    top:-40px;
+
+    transition:.4s;
+
+}
+
+.procedure-card::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:0;
+
+    width:100%;
+
+    height:5px;
+
+    background:
+
+    linear-gradient(90deg,#2563eb,#38bdf8);
+
+}
+
+.procedure-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:
+
+    0 30px 70px rgba(37,99,235,.18);
+
+}
+
+.procedure-card:hover::before{
+
+    transform:scale(1.8);
+
+}
+
+.procedure-card h5{
+
+    font-size:22px;
+
+    color:#0f172a;
+
+    font-weight:700;
+
+    margin-bottom:18px;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.procedure-card p{
+
+    color:#64748b;
+
+    line-height:1.8;
+
+    margin-bottom:28px;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.procedure-card a{
+
+    color:#2563eb;
+
+    font-weight:700;
+
+    text-decoration:none;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    transition:.3s;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+.procedure-card a:hover{
+
+    color:#dc3545;
+
+    gap:14px;
+
+}
+
+
+/* ===================================================
+   CONSULTATION
+=================================================== */
+
+.consultation{
+
+    padding:100px 0;
+
+    background:#fff;
+
+}
+
+.consult-box{
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:30px;
+
+    background:
+
+    linear-gradient(135deg,#2563eb,#1d4ed8);
+
+    color:#fff;
+
+    padding:80px;
+
+    box-shadow:
+
+    0 35px 80px rgba(37,99,235,.30);
+
+}
+
+.consult-box::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:500px;
+
+    height:500px;
+
+    background:rgba(255,255,255,.07);
+
+    border-radius:50%;
+
+    top:-220px;
+
+    right:-120px;
+
+}
+
+.consult-box::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:300px;
+
+    height:300px;
+
+    background:rgba(255,255,255,.06);
+
+    border-radius:50%;
+
+    left:-80px;
+
+    bottom:-120px;
+
+}
+
+.consult-box h2{
+
+    position:relative;
+
+    z-index:2;
+
+    font-size:2.3rem;
+
+    font-weight:700;
+
+}
+
+.consult-box p{
+
+    position:relative;
+
+    z-index:2;
+
+    margin-top:20px;
+
+    line-height:1.9;
+
+    font-size:1.1rem;
+
+    max-width:850px;
+
+    margin-left:auto;
+
+    margin-right:auto;
+
+}
+
+.consult-box .btn{
+
+    position:relative;
+
+    z-index:2;
+
+    padding:15px 36px;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    transition:.35s;
+
+}
+
+.consult-box .btn-light{
+
+    color:#2563eb;
+
+}
+
+.consult-box .btn-light:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 15px 35px rgba(255,255,255,.3);
+
+}
+
+.consult-box .btn-outline-light:hover{
+
+    background:#fff;
+
+    color:#2563eb;
+
+}
+
+
+/* ===================================================
+   BOTTOM CTA
+=================================================== */
+
+.bottom-banner{
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:
+
+    linear-gradient(135deg,#0f172a,#1e293b);
+
+    color:#fff;
+
+    padding:90px 0;
+
+}
+
+.bottom-banner::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:450px;
+
+    height:450px;
+
+    background:rgba(255,255,255,.04);
+
+    border-radius:50%;
+
+    right:-150px;
+
+    top:-120px;
+
+}
+
+.bottom-banner h2{
+
+    font-size:2.4rem;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+.bottom-banner p{
+
+    color:#cbd5e1;
+
+    line-height:1.9;
+
+    font-size:1.05rem;
+
+}
+
+.banner-buttons{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+}
+
+.banner-buttons .btn{
+
+    border-radius:50px;
+
+    padding:14px 30px;
+
+    font-weight:600;
+
+    transition:.35s;
+
+}
+
+.banner-buttons .btn:hover{
+
+    background:#fff;
+
+    color:#2563eb;
+
+    transform:translateY(-4px);
+
+}
+
+
+/* ===================================================
+   RESPONSIVE
+=================================================== */
+
+@media(max-width:991px){
+
+.display-5{
+
+font-size:2.6rem;
+
+}
+
+.consult-box{
+
+padding:50px 30px;
+
+}
+
+.banner-buttons{
+
+justify-content:center;
+
+margin-top:35px;
+
+}
+
+.bottom-banner{
+
+text-align:center;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.display-5{
+
+font-size:2.2rem;
+
+}
+
+.consult-box h2{
+
+font-size:1.8rem;
+
+}
+
+.lead{
+
+font-size:1rem;
+
+}
+
+.banner-buttons{
+
+justify-content:center;
+
+}
+
+}
